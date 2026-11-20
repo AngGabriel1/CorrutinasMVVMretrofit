@@ -6,8 +6,8 @@ import androidx.activity.compose.setContent
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.corrutinasmvvmretrofit.Screens.CuentaScreen
-import com.example.corrutinasmvvmretrofit.ViewModel.CuentaViewModel
+import com.example.corrutinasmvvmretrofit.Screens.CuentaTaskScreen
+import com.example.corrutinasmvvmretrofit.ViewModel.CuentaTaskViewModel
 import com.example.corrutinasmvvmretrofit.ui.theme.CorrutinasMVVMretrofitTheme
 
 class MainActivity : ComponentActivity() {
@@ -19,10 +19,10 @@ class MainActivity : ComponentActivity() {
 
             CorrutinasMVVMretrofitTheme {
 
-                val cuentaViewModel: CuentaViewModel = viewModel()
+                val tareaViewModel: CuentaTaskViewModel = viewModel()
 
-                CuentaScreen(
-                    viewModel = cuentaViewModel
+                CuentaTaskScreen(
+                    viewModel = tareaViewModel
                 )
             }
         }
@@ -36,9 +36,9 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun AforoPreview() {
     CorrutinasMVVMretrofitTheme {
-        val aforoViewModel: CuentaViewModel = viewModel()
+        val aforoViewModel: CuentaTaskViewModel = viewModel()
 
-        CuentaScreen(
+        CuentaTaskScreen(
             viewModel = aforoViewModel
         )
     }
