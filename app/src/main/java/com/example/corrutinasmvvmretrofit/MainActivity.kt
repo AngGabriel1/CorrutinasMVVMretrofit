@@ -1,4 +1,3 @@
-
 package com.example.corrutinasmvvmretrofit
 
 import android.os.Bundle
@@ -7,8 +6,8 @@ import androidx.activity.compose.setContent
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.corrutinasmvvmretrofit.Screens.InscripcionScreen
-import com.example.corrutinasmvvmretrofit.ViewModel.InscripcionViewModel
+import com.example.corrutinasmvvmretrofit.Screens.CarritoScreen
+import com.example.corrutinasmvvmretrofit.ViewModel.CarritoViewModel
 import com.example.corrutinasmvvmretrofit.ui.theme.CorrutinasMVVMretrofitTheme
 
 class MainActivity : ComponentActivity() {
@@ -20,10 +19,10 @@ class MainActivity : ComponentActivity() {
 
             CorrutinasMVVMretrofitTheme {
 
-                val inscripcionViewModel: InscripcionViewModel = viewModel()
+                val carritoViewModel: CarritoViewModel = viewModel()
 
-                InscripcionScreen(
-                    viewModel = inscripcionViewModel
+                CarritoScreen(
+                    viewModel = carritoViewModel
                 )
             }
         }
@@ -32,13 +31,14 @@ class MainActivity : ComponentActivity() {
 
 
 
+
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun AforoPreview() {
     CorrutinasMVVMretrofitTheme {
-        val aforoViewModel: InscripcionViewModel = viewModel()
+        val aforoViewModel: CarritoViewModel = viewModel()
 
-        InscripcionScreen(
+        CarritoScreen(
             viewModel = aforoViewModel
         )
     }
