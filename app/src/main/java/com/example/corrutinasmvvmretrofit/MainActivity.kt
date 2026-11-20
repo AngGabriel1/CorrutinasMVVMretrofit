@@ -11,7 +11,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.corrutinasmvvmretrofit.Screens.CarreraScreen
+import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.corrutinasmvvmretrofit.Screens.PresupuestoScreen
+import com.example.corrutinasmvvmretrofit.ViewModel.PresupuestoViewModel
 import com.example.corrutinasmvvmretrofit.ui.theme.CorrutinasMVVMretrofitTheme
 
 class MainActivity : ComponentActivity() {
@@ -20,7 +22,12 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             CorrutinasMVVMretrofitTheme {
-                    CarreraScreen()
+
+                val presupuestoViewModel: PresupuestoViewModel = viewModel()
+
+                PresupuestoScreen(
+                    viewModel = presupuestoViewModel
+                )
             }
         }
     }
@@ -36,8 +43,12 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 
 @Preview(showBackground = true)
 @Composable
-fun GreetingPreview() {
+fun PresupuestoPreview() {
     CorrutinasMVVMretrofitTheme {
-        CarreraScreen()
+        val presupuestoViewModel = PresupuestoViewModel()
+
+        PresupuestoScreen(
+            viewModel = presupuestoViewModel
+        )
     }
 }
