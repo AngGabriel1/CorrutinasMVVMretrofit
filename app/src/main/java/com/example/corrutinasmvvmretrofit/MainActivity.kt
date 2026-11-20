@@ -7,8 +7,8 @@ import androidx.activity.compose.setContent
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.corrutinasmvvmretrofit.Screens.LecturaScreen
-import com.example.corrutinasmvvmretrofit.ViewModel.LecturaViewModel
+import com.example.corrutinasmvvmretrofit.Screens.InscripcionScreen
+import com.example.corrutinasmvvmretrofit.ViewModel.InscripcionViewModel
 import com.example.corrutinasmvvmretrofit.ui.theme.CorrutinasMVVMretrofitTheme
 
 class MainActivity : ComponentActivity() {
@@ -20,10 +20,10 @@ class MainActivity : ComponentActivity() {
 
             CorrutinasMVVMretrofitTheme {
 
-                val lecturaViewModel: LecturaViewModel = viewModel()
+                val inscripcionViewModel: InscripcionViewModel = viewModel()
 
-                LecturaScreen(
-                    viewModel = lecturaViewModel
+                InscripcionScreen(
+                    viewModel = inscripcionViewModel
                 )
             }
         }
@@ -31,13 +31,14 @@ class MainActivity : ComponentActivity() {
 }
 
 
+
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun AforoPreview() {
     CorrutinasMVVMretrofitTheme {
-        val aforoViewModel: LecturaViewModel = viewModel()
+        val aforoViewModel: InscripcionViewModel = viewModel()
 
-        LecturaScreen(
+        InscripcionScreen(
             viewModel = aforoViewModel
         )
     }
